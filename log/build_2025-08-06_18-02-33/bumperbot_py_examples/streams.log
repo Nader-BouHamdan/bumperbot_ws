@@ -1,0 +1,45 @@
+[0.417s] Invoking command in '/home/nader/bumperbot_ws/src/bumperbot_py_examples': PYTHONPATH=/home/nader/bumperbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/nader/bumperbot_ws/build/bumperbot_py_examples/build install --record /home/nader/bumperbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
+[0.553s] running egg_info
+[0.553s] creating ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info
+[0.563s] writing ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/PKG-INFO
+[0.563s] writing dependency_links to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/dependency_links.txt
+[0.563s] writing entry points to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/entry_points.txt
+[0.563s] writing requirements to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/requires.txt
+[0.563s] writing top-level names to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/top_level.txt
+[0.564s] writing manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[0.583s] reading manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[0.583s] writing manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[0.583s] running build
+[0.584s] running build_py
+[0.584s] creating /home/nader/bumperbot_ws/build/bumperbot_py_examples/build
+[0.584s] creating /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib
+[0.584s] creating /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[0.584s] copying bumperbot_py_examples/__init__.py -> /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[0.584s] copying bumperbot_py_examples/simple_subscriber.py -> /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[0.584s] copying bumperbot_py_examples/simple_publisher.py -> /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[0.584s] copying bumperbot_py_examples/simple_parameter.py -> /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[0.584s] running install
+[0.588s] running install_lib
+[0.598s] creating /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[0.598s] copying /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/__init__.py -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[0.599s] copying /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_subscriber.py -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[0.599s] copying /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_publisher.py -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[0.599s] copying /home/nader/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_parameter.py -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[0.599s] byte-compiling /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/__init__.py to __init__.cpython-312.pyc
+[0.599s] byte-compiling /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_subscriber.py to simple_subscriber.cpython-312.pyc
+[0.599s] byte-compiling /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_publisher.py to simple_publisher.cpython-312.pyc
+[0.600s] byte-compiling /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_parameter.py to simple_parameter.cpython-312.pyc
+[0.600s] running install_data
+[0.600s] creating /home/nader/bumperbot_ws/install/bumperbot_py_examples/share/ament_index
+[0.600s] creating /home/nader/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index
+[0.600s] creating /home/nader/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index/packages
+[0.600s] copying resource/bumperbot_py_examples -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index/packages
+[0.600s] copying package.xml -> /home/nader/bumperbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples
+[0.601s] running install_egg_info
+[0.611s] Copying ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info to /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples-0.0.0-py3.12.egg-info
+[0.612s] running install_scripts
+[0.681s] Installing simple_parameter script to /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[0.681s] Installing simple_publisher script to /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[0.681s] Installing simple_subscriber script to /home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[0.681s] writing list of installed files to '/home/nader/bumperbot_ws/build/bumperbot_py_examples/install.log'
+[0.698s] Invoked command in '/home/nader/bumperbot_ws/src/bumperbot_py_examples' returned '0': PYTHONPATH=/home/nader/bumperbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nader/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/nader/bumperbot_ws/build/bumperbot_py_examples/build install --record /home/nader/bumperbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data

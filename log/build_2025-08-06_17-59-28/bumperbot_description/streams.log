@@ -1,0 +1,56 @@
+[0.006s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake /home/nader/bumperbot_ws/src/bumperbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nader/bumperbot_ws/install/bumperbot_description
+[0.105s] -- The C compiler identification is GNU 13.3.0
+[0.161s] -- The CXX compiler identification is GNU 13.3.0
+[0.177s] -- Detecting C compiler ABI info
+[0.281s] -- Detecting C compiler ABI info - done
+[0.287s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.287s] -- Detecting C compile features
+[0.288s] -- Detecting C compile features - done
+[0.296s] -- Detecting CXX compiler ABI info
+[0.378s] -- Detecting CXX compiler ABI info - done
+[0.384s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.384s] -- Detecting CXX compile features
+[0.384s] -- Detecting CXX compile features - done
+[0.386s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.487s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.532s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.547s] -- Found xacro: 2.0.13 (/opt/ros/jazzy/share/xacro/cmake)
+[0.548s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.609s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.609s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.609s] -- Added test 'lint_cmake' to check CMake code style
+[0.610s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.610s] -- Added test 'xmllint' to check XML markup files
+[0.611s] -- Configuring done (0.6s)
+[0.614s] -- Generating done (0.0s)
+[0.615s] -- Build files have been written to: /home/nader/bumperbot_ws/build/bumperbot_description
+[0.619s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake /home/nader/bumperbot_ws/src/bumperbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/nader/bumperbot_ws/install/bumperbot_description
+[0.620s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_description -- -j20 -l20
+[0.648s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_description -- -j20 -l20
+[0.660s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_description
+[0.665s] -- Install configuration: ""
+[0.665s] -- Execute custom install script
+[0.666s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/base_link.STL
+[0.672s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/caster_front_link.STL
+[0.678s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/caster_rear_link.STL
+[0.683s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/imu_link.STL
+[0.689s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/wheel_left_link.STL
+[0.696s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//meshes/wheel_right_link.STL
+[0.702s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//urdf/bumperbot.urdf.xacro
+[0.710s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description//launch/display.launch.py
+[0.719s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description
+[0.730s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description
+[0.741s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh
+[0.746s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv
+[0.751s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh
+[0.758s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv
+[0.763s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash
+[0.769s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh
+[0.776s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh
+[0.782s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv
+[0.787s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv
+[0.793s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description
+[0.799s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake
+[0.805s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake
+[0.812s] -- Symlinking: /home/nader/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml
+[0.819s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/nader/bumperbot_ws/install/bumperbot_py_examples:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_description

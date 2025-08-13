@@ -1,0 +1,73 @@
+[0.008s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/nader/bumperbot_ws/src/bumperbot_cpp_examples -DCMAKE_INSTALL_PREFIX=/home/nader/bumperbot_ws/install/bumperbot_cpp_examples
+[0.046s] -- The C compiler identification is GNU 13.3.0
+[0.084s] -- The CXX compiler identification is GNU 13.3.0
+[0.096s] -- Detecting C compiler ABI info
+[0.160s] -- Detecting C compiler ABI info - done
+[0.167s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.167s] -- Detecting C compile features
+[0.167s] -- Detecting C compile features - done
+[0.174s] -- Detecting CXX compiler ABI info
+[0.241s] -- Detecting CXX compiler ABI info - done
+[0.247s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.247s] -- Detecting CXX compile features
+[0.247s] -- Detecting CXX compile features - done
+[0.249s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.344s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.404s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.426s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.433s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.441s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.451s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.494s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.495s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.549s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.565s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.585s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.633s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.644s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.707s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.707s] -- Configured cppcheck include dirs: 
+[0.707s] -- Configured cppcheck exclude dirs and/or files: 
+[0.707s] -- Added test 'lint_cmake' to check CMake code style
+[0.708s] -- Added test 'uncrustify' to check C / C++ code style
+[0.708s] -- Configured uncrustify additional arguments: 
+[0.708s] -- Added test 'xmllint' to check XML markup files
+[0.709s] -- Configuring done (0.7s)
+[0.718s] -- Generating done (0.0s)
+[0.721s] -- Build files have been written to: /home/nader/bumperbot_ws/build/bumperbot_cpp_examples
+[0.728s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/nader/bumperbot_ws/src/bumperbot_cpp_examples -DCMAKE_INSTALL_PREFIX=/home/nader/bumperbot_ws/install/bumperbot_cpp_examples
+[0.728s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_cpp_examples -- -j20 -l20
+[0.768s] [ 16%] [32mBuilding CXX object CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o[0m
+[0.768s] [ 33%] [32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o[0m
+[0.768s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_parameter.dir/src/simple_parameter.cpp.o[0m
+[2.511s] [ 66%] [32m[1mLinking CXX executable simple_parameter[0m
+[2.594s] [ 66%] Built target simple_parameter
+[3.270s] [ 83%] [32m[1mLinking CXX executable simple_publisher[0m
+[3.370s] [ 83%] Built target simple_publisher
+[4.952s] [100%] [32m[1mLinking CXX executable simple_subscriber[0m
+[5.097s] [100%] Built target simple_subscriber
+[5.107s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_cpp_examples -- -j20 -l20
+[5.107s] Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_cpp_examples
+[5.112s] -- Install configuration: ""
+[5.112s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher
+[5.112s] -- Set non-toolchain portion of runtime path of "/home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher" to ""
+[5.112s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber
+[5.114s] -- Set non-toolchain portion of runtime path of "/home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber" to ""
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter
+[5.115s] -- Set non-toolchain portion of runtime path of "/home/nader/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter" to ""
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_examples
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_examples
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.sh
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.dsv
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.sh
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.dsv
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.bash
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.sh
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.zsh
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.dsv
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/packages/bumperbot_cpp_examples
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig.cmake
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig-version.cmake
+[5.115s] -- Installing: /home/nader/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.xml
+[5.117s] Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_cpp_examples

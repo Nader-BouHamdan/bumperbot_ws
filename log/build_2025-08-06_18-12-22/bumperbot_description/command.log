@@ -1,0 +1,4 @@
+Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_description -- -j20 -l20
+Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/nader/bumperbot_ws/build/bumperbot_description -- -j20 -l20
+Invoking command in '/home/nader/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_description
+Invoked command in '/home/nader/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/nader/bumperbot_ws/build/bumperbot_description
